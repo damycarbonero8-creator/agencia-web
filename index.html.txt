@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Creación de Páginas Web para Empresas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 20px;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 30px;
+            background: #22c55e;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 10px;
+            width: 280px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #020617;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tu Empresa Necesita Estar en Internet</h1>
+    <p>Creo páginas web modernas y profesionales para negocios que aún no tienen presencia online.</p>
+    <a href="https://wa.me/TUNUMERO" class="btn">Solicitar Cotización</a>
+</header>
+
+<section>
+    <h2>¿Qué Incluye?</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Diseño Profesional</h3>
+            <p>Página moderna adaptada a móviles y computadoras.</p>
+        </div>
+        <div class="card">
+            <h3>Optimización SEO</h3>
+            <p>Para que aparezcas en Google cuando busquen tu negocio.</p>
+        </div>
+        <div class="card">
+            <h3>Entrega Rápida</h3>
+            <p>Tu página lista en 5 a 7 días.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>¿Por Qué Tener Página Web?</h2>
+    <p>Más clientes, más confianza y más ventas. Hoy todo el mundo busca en internet antes de comprar.</p>
+</section>
+
+<footer>
+    © 2026 - Desarrollo Web Profesional | Contáctame hoy mismo
+</footer>
+
+</body>
+</html>
